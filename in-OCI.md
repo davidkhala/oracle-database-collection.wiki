@@ -1,0 +1,1 @@
+- When we change shape of DB VM, it will gracefully drain connections, and OCI console showing `UPDATING`
