@@ -5,3 +5,6 @@
 - Apart from Oracle, PL/SQL is available in TimesTen in-memory database and IBM DB2.
 - It offers extensive error checking, numerous data types
 - It supports object-oriented programming, structured programming through functions, procedures and a variety of programming structures.
+
+## TroubleShoot
+- `show ...` trigger `ORA-00900: invalid SQL statement` because it is a SQL*Plus command
