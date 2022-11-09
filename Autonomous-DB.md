@@ -64,3 +64,4 @@ SYSUMF_ROLE
 
 # Connect
 [Connect from DataGrip](https://www.jetbrains.com/help/datagrip/connect-to-oracle-cloud-by-using-wallets.html#creating-the-oracle-oci-connection) is outdated and clumsy
+- TODO: try on [this](https://stackoverflow.com/questions/66017534/how-to-connect-to-oracle-21c-in-oracle-cloud-from-datagrip/66017535#66017535)
