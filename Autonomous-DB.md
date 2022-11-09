@@ -61,3 +61,6 @@ RECOVERY_CATALOG_USER
 RQADMIN
 SCHEDULER_ADMIN
 SYSUMF_ROLE
+
+# Connect
+[Connect from DataGrip](https://www.jetbrains.com/help/datagrip/connect-to-oracle-cloud-by-using-wallets.html#creating-the-oracle-oci-connection)
