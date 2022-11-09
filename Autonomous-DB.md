@@ -1,12 +1,17 @@
-## Data Actions
-### SQL
+# Data Actions
+## SQL
 Web version of SQL Developer Desktop
 
+## Data Studio
+Prerequisite
+- To have Data Studio tiles displayed for your user, please grant role `DWROLE` and **also check the 'Default' option.**. 
+- 
 
 
-### Database Users
+
+## Database Users
 Pre-defined roles
-#### Preserved pre-defined roles (Oct 2022)
+### Preserved pre-defined roles (Oct 2022)
 Although displayed in web side pane, these roles cannot be granted by `ADMIN` user
 
 ADP$IMPL
