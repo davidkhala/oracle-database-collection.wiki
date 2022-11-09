@@ -6,7 +6,7 @@ Web version of SQL Developer Desktop
 
 ### Database Users
 Pre-defined roles
-#### Preserved pre-defined roles
+#### Preserved pre-defined roles (Oct 2022)
 Although displayed in web side pane, these roles cannot be granted by `ADMIN` user
 
 ADP$IMPL
@@ -50,8 +50,9 @@ OEM_ADVISOR
 OEM_MONITOR
 PYQADMIN
 RDFCTX_ADMIN
-
-
-
-
-SYSUMF_ROLE, 
+RECOVERY_CATALOG_OWNER
+RECOVERY_CATALOG_OWNER_VPD
+RECOVERY_CATALOG_USER
+RQADMIN
+SCHEDULER_ADMIN
+SYSUMF_ROLE
