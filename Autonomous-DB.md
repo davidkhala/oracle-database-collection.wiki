@@ -4,8 +4,8 @@ Web version of SQL Developer Desktop
 
 ## Data Studio
 Prerequisite
-- To have Data Studio tiles displayed for your user, please grant role `DWROLE` and **also check the 'Default' option.**. 
-- 
+- To have Data Studio tiles displayed for your user, please grant role `DWROLE` as `Granted` and **also 'Default'**. 
+- Alternatively, if using SQL, `GRAND DWROLE TO &username` can give you both implicitly.
 
 
 
