@@ -1,3 +1,3 @@
 ## Data Actions
 ### SQL
-Online edit data
+Web version of SQL Developer Desktop
