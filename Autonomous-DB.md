@@ -67,4 +67,7 @@ SYSUMF_ROLE
 - [Discussion in ticket](https://youtrack.jetbrains.com/issue/DBE-8477)
 - TODO: try on [this](https://stackoverflow.com/questions/66017534/how-to-connect-to-oracle-21c-in-oracle-cloud-from-datagrip/66017535#66017535)
 
+Connect from SQL Developer
+- Wallet might be the most simple way to connect.
+
 TODO: Try TLS connection without wallet
