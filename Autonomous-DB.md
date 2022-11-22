@@ -72,4 +72,4 @@ Connect from SQL Developer
 
 TODO: Try TLS connection without wallet
 # Advanced Security
-Label Security, Database Vault, Data Safe are included
+[Label Security, Database Vault, Data Safe are included](https://docs.oracle.com/en-us/iaas/autonomous-database-shared/doc/gs-security-and-authentation-autonomous-database.html)
