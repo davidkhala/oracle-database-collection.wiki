@@ -71,3 +71,5 @@ Connect from SQL Developer
 - Wallet might be the most simple way to connect.
 
 TODO: Try TLS connection without wallet
+# Advanced Security
+Label Security, Database Vault, Data Safe are included
