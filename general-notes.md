@@ -4,4 +4,4 @@
 # health check
 `lsnrctl status`
 - `pg_isready` is more granular, allowing you to check the status of a specific PostgreSQL database.
-- In Oracle, the listener status reflects the availability of all databases served by that listener.
+- In Oracle, the listener status reflects the availability of all databases served by that listener. Or fallback to using another client (dev required)
