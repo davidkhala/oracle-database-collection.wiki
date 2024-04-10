@@ -16,7 +16,30 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - Physical dump
 - target location: different table in same/different DB
 - Data will be migrated from a partitioned source table to a partitioned archive table.
-## aggregation
+## usage
+Provision
+```
+BEGIN
+  DBMS_ILM.CREATE_POLICY(
+    policy_name        => 'archive_policy',
+    retention_time     => 365,
+    retention_unit     => 'DAYS',
+    destination_tablespace => 'ARCHIVED_DATA',
+    destination_service => 'pdb2.example.com:1521/pdb2',
+    destination_user   => 'archiver',
+    destination_password => 'password',
+    transport_tablespace => 'ARCHIVED_DATA',
+    transport_service  => 'pdb2.example.com:1521/pdb2',
+    transport_user     => 'archiver',
+    transport_password => 'password',
+    filter_predicate   => 'created_date < SYSDATE - 365',
+    move_method        => DBMS_ILM.MOVE_METHOD_FULL_COPY,
+    enable             => TRUE);
+END;
+```
+
+
+aggregation
 ```
 CREATE VIEW all_data AS
 SELECT *
