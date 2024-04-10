@@ -14,6 +14,6 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - allows you to define data classes and place them on different storage tiers
 - Oracle ILM cannot be fully implemented with Amazon RDS
 - Physical dump
-- target location: different Oracle table
+- target location: different table in same/different DB
 - Data will be migrated from a partitioned source table to a partitioned archive table.
 
