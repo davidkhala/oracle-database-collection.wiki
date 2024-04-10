@@ -16,4 +16,12 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - Physical dump
 - target location: different table in same/different DB
 - Data will be migrated from a partitioned source table to a partitioned archive table.
-
+## aggregation
+```
+CREATE VIEW all_data AS
+SELECT *
+FROM PDB1.table_name
+UNION ALL
+SELECT *
+FROM PDB2.table_name;
+```
