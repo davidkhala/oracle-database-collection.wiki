@@ -1,3 +1,7 @@
+# Oracle Net: manage db session
+It establishs and maintaining the connection between the client application and database server,
+- formerly known as "SQL*Net" or "Net8"
+
 ## Instant Client
 - Basic Light vs Basic
   - Basic Light has smaller in size, contains only English language error message files and only a few supported character set definitions (~250 sets)
