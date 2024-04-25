@@ -1,2 +1,12 @@
 https://blog.csdn.net/Post_Yuan/article/details/128735936
 
+Oracle中没有BINLOG日志的概念。
+# REDO Log
+REDO日志是Oracle在线或归档重做日志文件中记录的信息，可以用于重放事务信息。
+
+REDO日志在语句执行时生成并写入到SGA中的Redo log Buffer内存中，然后在COMMIT提交时刷新到磁盘上进行持久化保存。如果正好事务提交但数据库发现故障，此时REDO日志已经落盘但实际的数据还没来得及刷新到磁盘，可以在实例恢复的时候从REDO日志中进行重做，把数据进行恢复。
+
+# UNDO Log
+UNDO日志是Oracle在UNDO段中记录的信息，用于撤销或回滚事务。当对数据进行修改时，同时也会生成UNDO日志，UNDO日志中记录了数据被修改前的值，因此当事务回滚或某种原因执行失败时可以利用UNDO日志来将数据恢复到之前的状态。
+
+MVCC实现：Oracle的MVCC是利用UNDO回滚段机制。由于UNDO段中保存了某个数据修改前的映像数据。当在查询数据时，首先会在UNDO段中查找该数据块的前映像，然后把前映像和current块合并形成一个CR BLOCK，通过查询CR BLOCK来满足查询数据一致性。
