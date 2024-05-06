@@ -1,6 +1,9 @@
 - Oracle comes with the following default tablespaces: `SYSTEM`, `SYSAUX`, `USERS`, `UNDOTBS1`, `DATA` and `TEMP`.
 - You cannot rename a user/schema.
-
+- Static Data Dictionary Views
+  - https://www.oreilly.com/library/view/oracle-database-administration/1565925165/ch14s01.html
+  - since Oracle 6
+  - These are views owned by `SYS`
 # health check
 `lsnrctl status`
 - `pg_isready` is more granular, allowing you to check the status of a specific PostgreSQL database.
