@@ -15,8 +15,6 @@ SQLcl is a new command line interface for Oracle Database that improves upon SQL
 
 ## SQLDeveloper
 
-## PDB
-
 # Kafka Application
 Oracle Database 19c introduces Kafka application compatibility, powered by TEQ 
 
