@@ -9,6 +9,10 @@ base of thick client
   
 ## SQLPlus
 
+### SQLcl
+SQLcl is a new command line interface for Oracle Database that improves upon SQL*Plus, with better developers' experience
+- It adds features from SQL Developer like object name completion, query result formatting.
+
 ## SQLDeveloper
 
 ## PDB
