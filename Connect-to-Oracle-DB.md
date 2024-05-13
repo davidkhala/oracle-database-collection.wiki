@@ -10,10 +10,11 @@ base of thick client
 ## SQLPlus
 
 ## SQLDeveloper
-
+SQL Developer ships with all Oracle Database installs.
 ## SQLcl
 [SQLcl is a command-line interface for Oracle Database that combines the power of SQL*Plus and SQL Developer](https://www.oracle.com/database/technologies/appdev/sqlcl/sqlcl-faq.html)
 - Remember that SQLcl IS SQL Developer, just with a CLI vs a GUI.
+- SQLcl is included with SQL Developer
 
 
 # Kafka Application
