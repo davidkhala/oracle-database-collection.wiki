@@ -8,3 +8,10 @@
 `lsnrctl status`
 - `pg_isready` is more granular, allowing you to check the status of a specific PostgreSQL database.
 - In Oracle, the listener status reflects the availability of all databases served by that listener. Or fallback to using another client (dev required)
+
+# ILM
+You can also use **Automatic Data Optimization (ADO)** to automate the compression and movement of data between different tiers of storage within the database. 
+
+The `DBMS_ILM` package supports immediate evaluation or execution of ADO related tasks. 
+
+ADO task states: `Inactive`, `Active`, `Completed`
