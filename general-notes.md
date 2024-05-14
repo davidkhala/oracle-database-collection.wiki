@@ -12,9 +12,19 @@
 # ILM
 To implement an Information Lifecycle Management (ILM) strategy for data movement in your database, you can use Heat Map and Automatic Data Optimization (ADO) features.
 ## Heat Map
+track data access and modification.
+
+
+
+
+
 ## Automatic Data Optimization (ADO)
 You can also use **Automatic Data Optimization (ADO)** to automate the compression and movement of data between different tiers of storage within the database. 
 
 The `DBMS_ILM` package supports immediate evaluation or execution of ADO related tasks. 
 
 ADO task states: `Inactive`, `Active`, `Completed`
+
+Relation with Heat Map
+- The HEAT_MAP initialization parameter also enables and disables Automatic Data Optimization (ADO).
+- For ADO, Heat Map must be enabled at the system level.
