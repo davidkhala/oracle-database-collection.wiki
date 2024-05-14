@@ -14,7 +14,10 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 
 To implement an Information Lifecycle Management (ILM) strategy for data movement in your database, you can use Heat Map and Automatic Data Optimization (ADO) features.
 
-- License features: require [Advance Compression](https://github.com/davidkhala/oracle-database-collection/tree/main/licenses#advanced-compression) DBO + [Partitioning](https://github.com/davidkhala/oracle-database-collection/blob/main/licenses/README.md#partitioning) DBO
+- License (DB option) requirement
+  - [Advance Compression](https://github.com/davidkhala/oracle-database-collection/tree/main/licenses#advanced-compression)
+    - For feature: Automatic Data Optimization
+  - [Partitioning](https://github.com/davidkhala/oracle-database-collection/blob/main/licenses/README.md#partitioning) DBO
 - allows you to define data classes and place them on different storage tiers
 
 [Details](https://github.com/davidkhala/oracle-database-collection/tree/main/ILM)
