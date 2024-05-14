@@ -14,6 +14,8 @@ To implement an Information Lifecycle Management (ILM) strategy for data movemen
 ## Heat Map
 track data access and modification.
 
+Heat map tracking data is viewed with V$*, ALL*, DBA*, and USER* heat map views.
+
 
 
 
