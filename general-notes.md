@@ -10,6 +10,7 @@
 - In Oracle, the listener status reflects the availability of all databases served by that listener. Or fallback to using another client (dev required)
 
 # ILM
+https://github.com/davidkhala/oracle-database-collection/wiki/archive-solutions
 To implement an Information Lifecycle Management (ILM) strategy for data movement in your database, you can use Heat Map and Automatic Data Optimization (ADO) features.
 ## Heat Map
 track data access and modification.
