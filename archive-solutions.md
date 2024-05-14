@@ -10,7 +10,7 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - Aggregating current and archival data requires setting the Oracle initialization parameter `ROW ARCHIVAL VISIBILITY` to `ALL`.
 - SQL must be submitted to move current data to archive data.
 
-# [Information lifecycle management (ILM)](https://docs.oracle.com/en/database/oracle/oracle-database/19/vldbg/manage-data-db-ilm.html#GUID-69D6BDC0-3F05-49AF-81C8-51E83FA0B4A0)
+# [Information lifecycle management (ILM)](https://docs.oracle.com/en/database/oracle/oracle-database/23/vldbg/time-based-info.html#GUID-AC2B567F-14EF-4E7A-9992-076A2A820305)
 
 To implement an Information Lifecycle Management (ILM) strategy for data movement in your database, you can use Heat Map and Automatic Data Optimization (ADO) features.
 
