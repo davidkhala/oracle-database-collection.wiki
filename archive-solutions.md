@@ -25,7 +25,7 @@ To implement an Information Lifecycle Management (ILM) strategy for data movemen
 track data access and modification.
 
 ## Automatic Data Optimization (ADO)
-You can also use **Automatic Data Optimization (ADO)** to automate the compression and movement of data between different tiers of storage within the database. 
+You can also use **ADO** to automate the compression and movement of data between different tiers of storage within the database. 
 
 
 
