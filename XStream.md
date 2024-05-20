@@ -1,0 +1,1 @@
+https://docs.oracle.com/en/database/oracle/oracle-database/23/xstrm/introduction-to-xstream.html#GUID-644C0567-E409-4611-9D9E-C5C51FBF2DE0
