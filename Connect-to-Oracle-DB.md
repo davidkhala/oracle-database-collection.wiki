@@ -18,7 +18,9 @@ SQL Developer ships with all Oracle Database (on-prem) installs.
 
 
 # Kafka Application
-Oracle Database 19c introduces Kafka application compatibility, powered by TEQ 
+Kafka application compatibility, powered by TEQ
+- introduced in 19c
+- mature in 23ai
 
 ## [Configuring Transactional Event Queues (TEQ) in Oracle Database](https://docs.oracle.com/en/database/oracle/oracle-database/23/adque/Kafka_cient_interface_TEQ.html#GUID-6E031525-8D92-4862-AF11-F433184EF4B6)
 - Create a database user.
