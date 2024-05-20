@@ -25,5 +25,9 @@ Different
 - You can use True Cache with DBEE and DB free edition
 - You cannot use True Cache in DBSE
 
+# Drawback
+- Memory consuming
+- True Cache is a read-only cache, so you can't directly update the cache, but you can use [DML redirection](https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/enabling-dml-redirection.html#GUID-FC9A3203-B55B-4BC2-879D-A7DF2CAD3B2B) to indirectly update the cache.
+
 # Ref
 https://blogs.oracle.com/database/post/introducing-oracle-true-cache
