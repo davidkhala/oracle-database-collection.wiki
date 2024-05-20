@@ -1,4 +1,5 @@
 - Released in 23ai (backport technology from ExaData)
+- https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/overview-oracle-true-cache.html#ODBTC-GUID-147CD53B-DEA7-438C-9639-EDC18DAB114B
 
 # Design notes
 - An application directs queries to True Cache either manually or semi-automatically via the Oracle JDBC diver.
