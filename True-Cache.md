@@ -1,4 +1,28 @@
 - Released in 23ai (backport technology from ExaData)
 
+# Design notes
+- An application directs queries to True Cache either manually or semi-automatically via the Oracle JDBC diver.
+- A True Cache instance satisfies queries by using data that it caches for the database application services that it handles.
+  - When a cache miss occurs, a True Cache instance fetches blocks from the primary database instance.
+  - When a True Cache instance first starts, in addition to fetching blocks during cache miss, it also fetches surrounding blocks in large chunks to warm up.
+- Redo log based: similar to how a real-time redo apply happens in an Oracle Data Guard configuration
+  - **sub-second lag**: After a block is cached, it's updated automatically through redo apply from a primary database, usually with a sub-second lag.
+  - The primary database redo blocks are continuously sent to the True Cache standby redo log files by the LGWR process on the primary database instance in ASYNC mode.
+
+- **Native strong consistency**: Each query to a True Cache instance always returns consistent data and only committed data.
+
+## Compare to Oracle Active Data Guard
+- Glenn: It is actually use the active data guard redirect to a cache layer
+
+Similar  
+- True Cache is a fully functional, read-only replication of the primary database
+
+Different
+- True Cache is mostly diskless.
+
+# license
+- You can use True Cache with DBEE and DB free edition
+- You cannot use True Cache in DBSE
+
 # Ref
 https://blogs.oracle.com/database/post/introducing-oracle-true-cache
