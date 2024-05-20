@@ -1,8 +1,10 @@
+[Comparison of Change Data Capture (CDC) Techniques for the Oracle Database](https://www.oracle.com/uk/a/ocom/docs/techpaper-goldengate-advantages.pdf)
+
+# XStream
 https://docs.oracle.com/en/database/oracle/oracle-database/23/xstrm/introduction-to-xstream.html#GUID-644C0567-E409-4611-9D9E-C5C51FBF2DE0
 
 XStream provides a flexible infrastructure for sharing information between Oracle data sources and non-Oracle data sources. 
 
-# Use case: CDC
 A simple alternative of GoldenGate
 
 You can use XStream to meet the data and informational sharing needs of various organizations.
