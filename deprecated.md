@@ -1,5 +1,5 @@
 # Oracle Streams 
-Oracle Streams was later replaced with Goldengate
+Oracle Streams was later replaced with Goldengate，XStream 
 
 It provided tools to capture, process ('stage') and manage database events via TEQ
 
