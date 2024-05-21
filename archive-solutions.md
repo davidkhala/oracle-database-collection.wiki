@@ -30,5 +30,6 @@ track data access and modification.
 ## Automatic Data Optimization (ADO)
 You can also use **ADO** to automate the compression and movement of data between different tiers of storage within the database. 
 
-
+# Build your own
+https://stackoverflow.com/questions/1717932/whats-the-best-way-to-perform-data-archiving-on-an-oracle-database
 
