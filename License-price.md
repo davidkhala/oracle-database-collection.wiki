@@ -1,1 +1,0 @@
-[Oracle Technology Global Price List](https://www.oracle.com/assets/technology-price-list-070617.pdf)
