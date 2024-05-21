@@ -4,6 +4,7 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - Physical dump (proprietary Format)
 - Must use Oracle external tables to access data within files
 # [Oracle In-Database Archiving (IDA)](https://docs.oracle.com/en/database/oracle/oracle-database/19/vldbg/control-validity-visibility-data.html#GUID-BD1D524E-A55F-4CD4-911E-092E596F0D80) 
+[blog](https://blogs.oracle.com/dbstorage/post/in-database-archiving-a-little-known-oracle-database-feature)
 - Free feature: not required DB option license. It is also included in Oracle SE2
 - target location: same Oracle table
 - Logical dump
