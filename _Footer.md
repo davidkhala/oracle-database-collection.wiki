@@ -4,3 +4,5 @@
 
 # License
 [Licensing-Information](https://docs.oracle.com/en/database/oracle/oracle-database/23/dblic/Licensing-Information.html)
+
+[Oracle Technology Global Price List](https://www.oracle.com/assets/technology-price-list-070617.pdf)
