@@ -3,8 +3,7 @@
 
 # Design notes
 - An application directs queries to True Cache either manually or semi-automatically via the Oracle JDBC diver.
-  - Manually
-   - [The applications need to maintain two data sources, one to the primary database and the other to the True Cache instance. ](https://docs.oracle.com/en/database/oracle/oracle-database/23/jjdbc/JDBC-getting-started.html#GUID-DE0056E3-4E34-4F60-83CC-CE7CD531B3F0)
+  - [The applications need to maintain two data sources, one to the primary database and the other to the True Cache instance. ](https://docs.oracle.com/en/database/oracle/oracle-database/23/jjdbc/JDBC-getting-started.html#GUID-DE0056E3-4E34-4F60-83CC-CE7CD531B3F0)
 - A True Cache instance satisfies queries by using data that it caches for the database application services that it handles.
   - When a cache miss occurs, a True Cache instance fetches blocks from the primary database instance.
   - When a True Cache instance first starts, in addition to fetching blocks during cache miss, it also fetches surrounding blocks in large chunks to warm up.
