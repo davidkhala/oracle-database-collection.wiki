@@ -13,7 +13,7 @@
 ## [Application Model](https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/application-usage-models.html#GUID-516B11EB-A48F-4682-A203-B80BED778CC7)
 - An application directs queries to True Cache
   - manually, for non java app: [The applications need to maintain two data sources, one to the primary database and the other to the True Cache instance. ](https://docs.oracle.com/en/database/oracle/oracle-database/23/jjdbc/JDBC-getting-started.html#GUID-DE0056E3-4E34-4F60-83CC-CE7CD531B3F0)
-  - semi-automatically via the Oracle JDBC diver. The application maintains one logical connection that uses the database application service for the primary database. The JDBC Thin driver maintains physical connections to the primary database and True Cache.
+  - semi-automatically for Java. The application maintains one logical connection that uses the database application service for the primary database. The JDBC Thin driver maintains physical connections to the primary database and True Cache.
     - If it's read-only, the query is sent to True Cache 
 
 
