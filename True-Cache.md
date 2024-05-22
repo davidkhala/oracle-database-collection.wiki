@@ -29,7 +29,7 @@ Different
 - True Cache is mostly diskless.
 
 # license
-- You can use True Cache with DBEE and [DB free edition](https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/deploying-true-cache-containers.html#GUID-967008D7-0EA0-44E0-920D-43FFCEDC3D0E)
+- You can use True Cache with DBEE and [DB free edition](https://github.com/oracle/docker-images/blob/main/OracleDatabase/SingleInstance/README.md#running-oracle-true-cache-in-a-container-supported-from-version-2340-onwards)
 - You cannot use True Cache in DBSE
 
 # Drawback
