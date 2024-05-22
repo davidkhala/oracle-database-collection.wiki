@@ -2,8 +2,6 @@
 - https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/overview-oracle-true-cache.html#ODBTC-GUID-147CD53B-DEA7-438C-9639-EDC18DAB114B
 
 # Design notes
-- An application directs queries to True Cache either manually or semi-automatically via the Oracle JDBC diver.
-  - [The applications need to maintain two data sources, one to the primary database and the other to the True Cache instance. ](https://docs.oracle.com/en/database/oracle/oracle-database/23/jjdbc/JDBC-getting-started.html#GUID-DE0056E3-4E34-4F60-83CC-CE7CD531B3F0)
 - A True Cache instance satisfies queries by using data that it caches for the database application services that it handles.
   - When a cache miss occurs, a True Cache instance fetches blocks from the primary database instance.
   - When a True Cache instance first starts, in addition to fetching blocks during cache miss, it also fetches surrounding blocks in large chunks to warm up.
@@ -12,6 +10,14 @@
   - The primary database redo blocks are continuously sent to the True Cache standby redo log files by the LGWR process on the primary database instance in ASYNC mode.
 
 - **Native strong consistency**: Each query to a True Cache instance always returns consistent data and only committed data.
+## [Application Model](https://docs.oracle.com/en/database/oracle/oracle-database/23/odbtc/application-usage-models.html#GUID-516B11EB-A48F-4682-A203-B80BED778CC7)
+- An application directs queries to True Cache
+  - manually, for non java app: [The applications need to maintain two data sources, one to the primary database and the other to the True Cache instance. ](https://docs.oracle.com/en/database/oracle/oracle-database/23/jjdbc/JDBC-getting-started.html#GUID-DE0056E3-4E34-4F60-83CC-CE7CD531B3F0)
+  - semi-automatically via the Oracle JDBC diver. The application maintains one logical connection that uses the database application service for the primary database. The JDBC Thin driver maintains physical connections to the primary database and True Cache.
+    - If it's read-only, the query is sent to True Cache 
+
+
+
 
 ## Compare to Oracle Active Data Guard
 - Glenn: It is actually use the active data guard redirect to a cache layer
