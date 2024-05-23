@@ -12,7 +12,7 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - SQL must be submitted to move current data to archive data.
 
 # Transportable
-
+When you use transportable tablespaces or transportable tables, the transported data is a self-contained set of files that can be imported into any Oracle database.
 ## Compare to Data Pump
 The Transportable Tablespace method is generally much faster than a conventional export/import of the same data 
 - because the data files containing all of the actual data are simply copied to the destination location. 
