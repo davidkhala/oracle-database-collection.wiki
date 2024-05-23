@@ -11,6 +11,13 @@ https://aws.amazon.com/blogs/database/part-2-archival-solutions-for-oracle-datab
 - Aggregating current and archival data requires setting the Oracle initialization parameter `ROW ARCHIVAL VISIBILITY` to `ALL`.
 - SQL must be submitted to move current data to archive data.
 
+# Transportable
+
+## Compare to Data Pump
+The Transportable Tablespace method is generally much faster than a conventional export/import of the same data 
+- because the data files containing all of the actual data are simply copied to the destination location. 
+- You use Data Pump to transfer only the metadata of the tablespace objects to the new database.
+
 # [Information lifecycle management (ILM)](https://docs.oracle.com/en/database/oracle/oracle-database/23/vldbg/time-based-info.html#GUID-AC2B567F-14EF-4E7A-9992-076A2A820305)
 
 To implement an Information Lifecycle Management (ILM) strategy for data movement in your database, you can use Heat Map and Automatic Data Optimization (ADO) features.
