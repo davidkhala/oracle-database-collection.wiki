@@ -1,0 +1,1 @@
+[white paper](https://www.oracle.com/technetwork/database/options/clustering/applicationcontinuity/applicationcontinuityformaa-6348196.pdf)
