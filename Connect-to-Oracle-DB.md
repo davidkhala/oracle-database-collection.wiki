@@ -3,10 +3,22 @@ It establishs and maintaining the connection between the client application and 
 - formerly known as "SQL*Net" or "Net8"
 
 ## [Instant Client](https://www.oracle.com/database/technologies/instant-client.html)
-base of thick client 
-- Basic Light vs Basic
-  - Basic Light has smaller in size, contains only English language error message files and only a few supported character set definitions (~250 sets)
-  
+aka. thick client mode
+### Components
+Base - one of these packages is required
+- Basic Package
+- Basic Light Package: Basic Light has smaller in size, contains only English language error message files and only a few supported character set definitions (~250 sets)
+
+Tools: optional packages
+- [SQL*Plus Package]
+- [Tools Package]: Includes Data Pump, SQL*Loader and Workload Replay Client
+
+Development and Runtime - optional packages
+- SDK Package
+- JDBC Supplement Package
+- ODBC Package
+- Precompiler Package: Additional files for Pro*C and Pro*COBOL
+
 ## SQLPlus
 
 ## SQLDeveloper
