@@ -1,0 +1,1 @@
+https://www.oracle.com/hk/cloud/azure/oracle-database-at-azure/
