@@ -4,6 +4,7 @@ It establishs and maintaining the connection between the client application and 
 
 ## [Instant Client](https://www.oracle.com/database/technologies/instant-client.html)
 aka. thick client mode
+- adopt Oracle 原生加密(NNE) instead of TLS
 ### Components
 Base - one of these packages is required
 - Basic Package
